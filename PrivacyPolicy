@@ -1,0 +1,65 @@
+THREE STRANDS — PRIVACY POLICY
+Effective date: August 3, 2026
+
+Three Strands ("we," "us," or "the app") is a faith-based content filtering and accountability app operated by Alexandr Garlock Development House LLC (Buford, Georgia, USA). This policy explains what information the app collects, how it is used, and the choices you have. We designed Three Strands to collect as little as possible and to never sell your data.
+
+1. WHO WE ARE
+Three Strands is operated by Alexandr Garlock Development House LLC, Buford, Georgia, USA. If you have questions about this policy or your data, contact us at alexgarlock@agdevhouse.com.
+
+2. SUMMARY
+• We do NOT sell your personal information.
+• We do NOT use third-party advertising or tracking, and we do NOT track you across other apps or websites.
+• We collect the minimum needed to run the app: a sign-in identity, a display name and email (if you sign in with Apple and choose to share them), and the accountability connections you create.
+• To filter content, your device's DNS lookups are routed through our DNS server. This is how the filtering works. We do not keep DNS query logs.
+• You can delete your account and associated data at any time from within the app.
+
+3. INFORMATION WE COLLECT
+
+a. Account information (only if you sign in with Apple) — name (if shared), email (may be Apple's private relay), a unique account identifier, and a randomly generated friend code. You can use the app as a Guest without signing in; in Guest mode no account, name, or email is collected.
+
+b. Accountability and group data — partner connections, group membership (group name, join code, members), invites/join requests, and deliberately vague accountability alerts ("your partner may be struggling"). We never tell your partner which specific filter changed.
+
+c. Filter settings and schedules — stored locally on your device. A random device identifier is generated and stored locally (and shared with the DNS filtering component) so filtering can be applied to your device.
+
+d. DNS queries (how content filtering works) — when protection is on, your device's DNS lookups are sent over DNS-over-HTTPS to threestrands.cloud, which allows or blocks based on your categories. Required for the app to function; used ONLY for filtering; not sold, not used for ads/tracking. We do not keep DNS query logs; aggregate stats anonymize client IPs. Queries are associated only with the random device identifier.
+
+e. Notifications — delivered as local notifications; no remote push currently.
+
+4. HOW WE USE INFORMATION
+Authenticate you, provide accountability/group features, apply your filtering choices, send alerts/requests, and maintain security. We do not use your information for advertising, profiling, or sale.
+
+5. HOW INFORMATION IS SHARED
+• With your partner/group: name, friend code, and (once connected) email may be visible so they can reach out.
+• Service providers: Apple (Sign in with Apple), Supabase (database/auth hosting), and our DNS host.
+• Legal: disclosure if required by law or to protect rights/safety.
+We do NOT sell personal information or share it with advertisers or data brokers.
+
+6. DATA STORAGE AND SECURITY
+Data stored with Supabase, protected by per-user auth and row-level security. Encryption in transit (HTTPS/TLS). Session token stored in the device Keychain.
+
+7. DATA RETENTION
+Kept while your account exists. Deleting your account removes your user record, group memberships, owned groups, partner connections, invites, and notifications. Local settings removed on account/app deletion. No DNS query logs retained.
+
+8. YOUR CHOICES AND RIGHTS
+Use as Guest; manage what Apple shares in Apple ID settings; disconnect partners / leave groups; delete account and data via Settings > Delete Account; turn off filtering anytime (partner gets a vague alert). Additional regional rights available on request.
+
+9. SIGN IN WITH APPLE
+Apple's own policy governs Apple-handled info. Revoke access under Settings > Apple Account > Sign-In & Security > Apps Using Apple ID.
+
+10. CHILDREN'S PRIVACY
+General audience; not directed to children under 13; we don't knowingly collect their data.
+
+11. INTERNATIONAL USERS
+Data may be processed/stored in the US or other countries where providers operate.
+
+12. CHANGES TO THIS POLICY
+Updates reflected via the "Effective date" and, where appropriate, in-app notice.
+
+13. GOVERNING LAW
+Governed by the laws of the State of Georgia, USA.
+
+14. CONTACT
+alexgarlock@agdevhouse.com — Alexandr Garlock Development House LLC, Buford, Georgia, USA.
+
+⸻
+"A cord of three strands is not quickly broken." (Ecclesiastes 4:12)
